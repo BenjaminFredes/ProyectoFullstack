@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Partidos | Chilean Premier League</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    .team-logo {
+      width: 50px; 
+      height: auto; 
+      margin-right: 8px; 
+      object-fit: contain; 
+    }
+    .vs-text {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="Pagina.html">Chilean Premier League</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+        aria-controls="menu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="tabla.html">Tabla</a></li>
+          <li class="nav-item"><a class="nav-link" href="ranking.html">Ranking</a></li>
+          <li class="nav-item"><a class="nav-link active" href="partidos.html">Partidos</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+          <li class="nav-item"><a class="nav-link" href="seleccion.html">Selección</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="Perfil.html">Perfil</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Partidos de la Jornada</h2>
+
+    <div class="card mb-4 match-card shadow-sm">
+      <div class="card-body d-flex align-items-center justify-content-between flex-wrap">
+        <div class="d-flex align-items-center mb-2 mb-md-0">
+          <img
+            src="data:image/png;base64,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"
+            alt= "Colo-Colo"
+            class="team-logo"
+          />
+          <span class="team-name fw-semibold fs-5">Colo-Colo</span>
+          <span class="vs-text mx-3">vs</span>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Emblema_del_Club_Universidad_de_Chile.png"
+            alt="U. de Chile"
+            class="team-logo"
+          />
+          <span class="team-name fw-semibold fs-5">U. de Chile</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <i class="bi bi-clock-fill text-primary fs-5"></i>
+          <span class="match-time fs-5">15:00 hrs</span>
+          <button class="btn btn-outline-primary btn-sm">Ver detalles</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-4 match-card shadow-sm">
+      <div class="card-body d-flex align-items-center justify-content-between flex-wrap">
+        <div class="d-flex align-items-center mb-2 mb-md-0">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Escudo_Club_Deportivo_Universidad_Cat%C3%B3lica.svg/602px-Escudo_Club_Deportivo_Universidad_Cat%C3%B3lica.svg.png"
+            alt="U. Católica"
+            class="team-logo"
+          />
+          <span class="team-name fw-semibold fs-5">U. Católica</span>
+          <span class="vs-text mx-3">vs</span>
+          <img
+            src="data:image/png;base64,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"
+            alt="Palestino"
+            class="team-logo"
+          />
+          <span class="team-name fw-semibold fs-5">Palestino</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <i class="bi bi-clock-fill text-primary fs-5"></i>
+          <span class="match-time fs-5">18:00 hrs</span>
+          <button class="btn btn-outline-primary btn-sm">Ver detalles</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb-4 match-card shadow-sm">
+      <div class="card-body d-flex align-items-center justify-content-between flex-wrap">
+        <div class="d-flex align-items-center mb-2 mb-md-0">
+          <img
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABHNCSVQICAgIfAhkiAAAC6VJREFUeJztmntQ1NcVxz+/3eW1CLgIvpCoaCqCoBibGhStMYkFbGJtamwS8ZGgCZ1Uk2lMjEma+KrWTDqappk2dBo1xmkz1SRGk2h8EvERXkFFRGBFXUFAYHnJwu7e/vHbhWVXUJef0E75ztyZ3+P+7vmec889995zf9CLXvSiuzHrZzwOhPY0jx7Dsa/Z/ZeNLO9pHt2O+AdJzTqKqLuCqChCHNmDAJ7paV7dipQFvCwaEc0VCCC2p/mou1vgqtd4Of8ceQ31MG4MlXv3k97dHHoav3C4frTHWPSiF72A7guCUcAwIAAwA03dJPe/A2fSEZYqhKkcUaVHnM9AHN+P/qP3eQcY1dP87joM5xCiFiGMtlKLEHVyqb2MOPg5Z5C95H8eAYd288XalezLOMSRtStZBiRaqxGipoNiRIh6RPVFxLrX2dTdhCUlGzu8myv+/oQ0NUFQPwgdAsdP0jTtEbxpAay3YCLBtu18l/Q8cUry6gwqBduK8/IkJOY+uH8CfL4bvHVgseB96hjk5wOaTr4WgBXmPc3kDzfxmYK8OoViBvjn3/m5vz8gQO0NI0aAqQb8/MHLC4bdA1kZ3HrescL8J3ls5vTu2SQpZoCh9zCiucV2Y4X+wVBWDkGB4OEBKhV4eiD3dGcQ4OEN724gFYWH6M2gmAHUKvqoHVqTJLBY5OuqKvD0lY1wW7DAveGw/g3WKsWvIyhmgBYzFRaHICdJoPWBxhvg7SVLam7h9vvUCjMTeAmYC3gqxdMZihng6DHOemhsLWogMxsGDoa8fBgbDaUXoW8Atx4CdkgwKhyvwyp2HE7AtOAe9gJhSvG1QzEDvLqKj1CD/gLkZsCYCMACgTrw8AN9CQwbSedTIchBUg3FhZCdBX4nIVwN/5hJfOYsisJUbFGKMygXZII2h3Nm/HwGRMyHilII6AO7v4JnF0NRPgwaCFpfOvcAFfzwAzQ3Q0Q4+OrA3AJls2DIKJmtxQzv5VDz4veEA9e6SlwJAwz/1zSKfzUauAHn6uHcQKgbA0/OBo0Gjp+E2MnI26COoIacbBgbBZInIODaVTiU4bcjclv9Y1HDhLbVe9TwaR7MOUwocKUr5LtqAP8dUzHOjQQscmuWBkj/KbVRD+N/6RJYrBATY3vfETTQVA/HT0BkJLQ0Q9p3vPXrJUGroFIA7HyQLTNHkOShRvYiNaTmYE1OR8PtRxYXdCkGvB3NeUfl60yg2SZNCormRt9AiI6GmHF0rLxKLqdOwBUDTI6Fjz6ZgapfDZ5BX8TalQeYfZD5yw+pnqpvlmVhgWejUT0VyqGu6NAVrGp6BiGWyOXGIgSoojes421h7GTzYy/1iPJCRPo3CMt1xMmDvxSFRZeFEEIcOHBACCFEWlpasbPQeSHE37DLfQ6hn4sApna79nsfQYjn24isj+brjDSOma/btroOW952xbb7yzqMKM1HFGUjTp08Jpzx8ccfi82bNwvg386yt8fxjnjOJjsF8VY02e7q4W4MeNH0LO96quUWCiuoCg/kRfN7bLlwFlpaQG1b+Fgs8qKoxQxYIWI0XC0FXx84kfsKcQ+9TlC/Pi4CVq9ezZtvvgmAWq2eYrFY0oQQSJJMufAJGkfo8AH4vhTu/5xAoPpOFXErBqyPYY6nR9v93nxenVFNXeFZrntouKj1ocRsxiwBGjV4aAaj6zuDgL5TuGx4AGP9PNBVMnHKSzQ2VN1Uxvbt21uvrVbrJqBVeYD9F5GtIyCiHwCPuaOLW/hqRpv7Vy9AAF6utSSrTE8uZkt7Fz9y5Gjru71797Z7ZzQaheO3gAgICNA5CQiuWSAPP/E84pG+/NUdXdzygAAvGy0JKhtpAkxOVUaDaO2uHTt2UFRYwIkTJyguLiY5OZmpU6e0Vk5ISCA5OZni4mKOHz9OZWUlu3btateg0Wic7iSj4lpj282Dw93LLXaWougIkmPguGGm2blCSkpKpE6nY//+/ezcuZOQkJDWd/v27SM1NdWl0dTUVJKSkoiLk5NBYWFhGAwGEhMTSUxMRKvVRqxcuRIhhI2EhEXQAngADNDi74YubhlAmK3I4VOAp9p1p+br6+u/Zs0a5syZ0055gMmTJ3fY8KRJk9rdDx48mO3btxMREcG2bdtaI6VDLGiNRCYLLbgBt4ZAaQN19usgH7yd32/cuNEEYDI5jwzQarUkJSW5PN+wYQOqmyQM6upkUQaD4Tq0U94/2EFyQTWGO9HBDrcMsE/PtwAI6KeF5KE8AbS6J5DZ2NiITqejqcn1DGThwoUuz2bOnOnyTAiBr68vACtWrGg3168I5+Eg++bKAu+eJ9MdXdwyQOpFtl1voHUV8cJ9/AHa9U5+UVERI0eOJC8vz+V7Pz8/srKyyM3NJTc3l8zMzHZTnB16vZ6wsDD0ej3APsd3SVGsA5nDxVoAW6fcIdzdC+zafwmLPQ5EBTP8jUiWOFZIT0/fBODl1X6GLCsro3///sTExBAVFUVUVBTjx4/H29ubysrKdnUbGxvRarXk5OTscXy+diwvhAfyI/tMlGagETjppi5uY2ndQts8/Byiaj4CCHd477V161YRGxvbbj5fvHixy7LXjvj4eJf5PyMjQwDDHdodXb2gTW7DIgSwrHtUdsK6cZSJlLb9QNnTCCDCocp8nBQChNlsdlG+vr7epZ6trHdob2z5PJvytn3AH8fT3m3uEF3aDr+Ww4Rvi5HTWAIG9IHqBZxdHc1SW5UtwCrn7woKClzays3NdXkmSdIe4FWAjTEsrVlATrA98KlhfzEszyKmKzoogYeyZsm9YfcEsQSROYtzQKStziIcenXNmjXCYDCIkpISUVJSIq5evSpSUlKcel56y/ZtRM5s6YJj2yIFcTgBATzQVfJK5QQTjiayJ24obckPCZrNcL6K04cvsfq3GRwAPgRml1y+zOBBg7DYDg40Gg2Z2dn8ZMIEkKP97//8Y0bGhbJydCDhHvacj43ttrOQlEY0cLqrxJU8eQn/YCJZyVH4qDW0ZX9tEoxNYDRxorCCirw+cTF+sQlDtCGhSJKK5vJSjBlHTBHXvvhysI7o/lruDbAvcuyKq+BCJbySxr5dpcRz6/zybeFuHD396WACy6aFIkcYu1M7ShLICVK7t6iQF7XObGz3p8thZwE5b51mCXBKSbJ36+zNB1j36TSWje8PYTpcDeCcxnQMx1YoqILc6/Cbg3xYDhuAortB9K4fPgIxwONvjCFmVD/GBXoxSOcNEwfTZgQVHL0EV+qpyC7j+DvnOQXsBM51A7/ux9wBpLbmE5fICQ1gc09wUfIHiduGj8dN8/hu5/a7AkWHwCsRXB0TRJOlE1WEwOLvwcDZ4fRpjeMq2HqGOgHldNIpagnVqTIq3ytgglKcFTXAwXjENPuq3bZRapXgfC2cnqscrq24MrO9211Aw6Pf4ppGdhPuZIQ6hMnWo5lX4Rs9zIuE7GuQXwWLo+FvuRDkAzPDYGse6LxhyhA4UAJRwSAEZFyDRVGgrwGLgEF95AXV0L5y2xbR6SHbHUPRGGBPlaVdhtfiINgH6s2wfDJ8VgTlTVBpApMFjM1yR9e3gFlAPx9osYK3Bnw0cKYSTlfIz27Yjt7uBhQ1gH3sSxL8YJCVKK6B0wYI9YNAL5g4EHIqYHooNDTLnj0qEAK9odYEY4Phq2LQ14KhAUqMcKEGSus6Fe02FB0CKtu4X3qf7PZjgyE6GEpqYXoY3NtXrjPED2qbITYEjCbw94QWCySOAL0RYvrDoyPlNquboMZkcwCVTYaCUNQApfWgvy57gqcKCitl4mr5+AyVJPe4oQ5CbL/UBftCcB+4XAMXjXJdQ11bjJQkuY2GFtBXwpU6/JTkrPTIGsGt5/PGRB3vfzmX2Y7ToPQBnwC/Q15GdwQJ+RCmSz9FOEJRD+A21+sjA6lvnfoAJIj0pPZsM6UK87kllDbAbSG/hsbPCsAq5CM1tYRXWQs3eoJLL3rxf47/AHyFJDj+fjBUAAAAAElFTkSuQmCC"
+            alt="Cobresal"
+            class="team-logo"
+          />
+          <span class="team-name fw-semibold fs-5">Cobresal</span>
+          <span class="vs-text mx-3">vs</span>
+          <img
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABHNCSVQICAgIfAhkiAAAEc5JREFUeJztm3l0VFW2xn/nVqWSVOZUqFQGkogYSIKEUeZRRBkaaIP6XLYN0qJ0MzihKNIo2iiKgq049IDS2t3PAe0GJSDKqEwuI5AAYc5EBjJWUpkqqbrn/VEBElJjRHut9963Vq3cuvfb++y9z6lz99nnBLqAqqqqkcXFF+SeXTvlt3v3LHXG2fTvTa99uvFTWVxcLM1mc5KvbVRXVyeUlZXJvbt3yW/37nndRRtLNn6yUebn58uampqxvrYBoHRFyG63zyvMz28GUkaOHvOCM870GdMfBobnZOdgs9nm+dqGqqoPFObnI1V15MjRYxa5aOMlIUSvnOycJqvV6nMbXcbxnJx/+EDXHDp46G++tnHi+PENt6bH+XnL379/vy82dR0njh0TXZHLysryWu5Ubm6X2jiw/0CX5P4f/6chpfyllFL7n7bj54aUUiOlvF3s+Ppref78OXr16l2QnJycGW0ybQO2CyGa/9NGXktIKRVgYllp6aRTp05Nzc090SMtLQ02b9pkAeSlz9TbJsr1f/mL3L1r58X8vLz3pZS/llLG/2fN9x1SynApZUZhYcE7u3buzH/v3fVy+uRJl/0E5NfbtzeKLzZvrpw6bZohITIEgIZqC1XtFKUmRjJn3iJS0tKJiY37pucNyXtCQsP2AfuFEHU/v2udIaUUwNDWFuvI3BPHxpSWlIw7ffKE/r/f/zMHjp6/zDMAQW1+FlZb2Lljh0UrFNHSXllQZAhBAFJF1DRwYsFeFlcUw8YCKPpmFLt2j8q4TceEKXeRuWWLzWg0fhcfH58VbTL9AGQDx4UQ1p/Q2R5Aeq3Z3D8/P29gRUXF0A3r/xy5b+cW/vrPHBg5BRJTwHQj3LOZ+KL+KCqgBHTSpdFobFpFUWxuW7TbINwAEd0gdTDcNotPba18mvUDLJyiBYYDw6+PNjDtrntI69OHzzf9m9CQoPOhYeFnw8LDC03RpqLAoOAyoAKoAeqBJqAVx3DUAAGAHggHDC3W5ujKivK4GnNNgrm6pkddfX1yVVWNfsUzy9me+QX7vz98xcaMVZD+NLwUAFKCVNv+2sHeCsJ5PiUURdVqNBr3AXCE3aHsEhQNwYZuGADZNqSaGiy88frr2ABSMuDGET2oLOlBVSmcPo0xrIaexibiElOISUgmNCwcIUAIgSol1uZmyovzKDz3A6XVfpw8r4VeqRAV6/gUnYasDQCY/CEhMhgQiGoLVUYT9X5+YGvBF2gUxa5VFC8C4DQgssMtrc6f2Eh/RLWF+pRUqgbdAqoNECAE5RLKAc5+R+Cbc2m6SqUWsM1aBxnPOG4I0daGBEWDIedrgrOuBLyTPV2AEELVajQau2eqj4ql6nDeflVsFQ2hCkTQ2RFRbaFegSop2wLXDrJN5zWGolGkotFqr3kA3MJjZ3WtN7sEiaogpe8/gf8lkEhVkVL+PCNAKKBoUTUa1wYpGtBoHVx+loWd1ArBTzcChAKKBlQ7VBRAwSnqP8ukHqDa0pm//q8wvQoSkyH6OtD4OWR/qlhIVC2Iaz4CpFBAq4PyPNi/Fb59k1QNzF+7lrSFK4iNjSM8PBydvz8Ara2t1JrNlJWWcuJ4Nn9/+0H2ZtfAgPtg7C8gJtmh81pDYNcqimi9ljplIMjqYnj5MSjfxj/e38DNn5QSbTI5ITcBKogwoqKiuL5nT0aMGsXcefOprqpi964dZNxxO5CO7ZaRSP9raSkIhF2rKBrfsgcPKGwCdr/LF59vYsrUre7JtmpAgl9Qp0eRBgO3z7wTKe9k966djBt/M7VAQmdqlyGEsCk6nd81CYBU7RRWW1i+7Gmam5uZMnWaZ6GWfLDme6SNHTceu93OH9euobDagr312vSZoiitWv+AwB+9cGltbqK00caunTsZO26c94INmwA7BI/0SFUUhUUPP8Ko0WMYMHAgUVjRO8sKfYBWq7VqBZ2yUp/Q0thAWbPK2TNnuL5nT+8FbZXQvLrteglojV6J9R8wgLLSUkwxMYRXWwjrgs2XoPP3typaraaxqwrsQFmzSn5+nm/OA1QudOxKKEDFAp9Eo00mKisrMQNW6PJrUqvRNCmBen2Dz5JCIIELwJHDh0lMTPJNvupVaP3wynfbJ1C52icVBoOB/Lw8ygC1i9mzoiiNSkhIqO9VHUWhYc1zvP/eu6T36+eDoB3Kn4TGxR17TQBNT0D5EgfHSyQmJbFtayaN79xHV9YQer3eogT4+5t9ktJoIXcfY/qVcO/s+7yTkc1Qtw2KtGB9yfmQFYD1ZQenbiuo3k1Nt942ifvvvRO+2+LIHH1AUHBwrTZQr/chAAJsrbBhPuvPnPHAbYamY9C4E+qXOG65XgZcVg9AzWRH3Sh4NejHgn8aKIEuxV58dR1/NRohfRzoAr2uDwQE+NcqQEW/5B60NnsRcUUDx/ayYO4st5OetNmwF5shcBAYnoBECVH7HaUpd7ZJQCRBt0MOGcNihw43zgNEdevGK6tWwoHPQfFii6MtQP7+AZUKUDFk9DjqGr1YEwngw8UsePRJtzTVXEtr3VUDK2gYxLVA4CpwVttQAf1rEJcH+ps823IV7pk1B758GewteHottDQ2MLR/X4BKBSiLi4/H46tAKFB2DhPQq3dvt1RrXj7NJ085fxi1BILf7jgSJBCyAQwPebLCJUwmE3dNmwB5OaC4XzhVWyWDh40AKFOAC/Hx3T23oCiQc5DVG971SLVs+hzLmrdcEyLngd9sx7UEdAsgYpZnGzxgzm8fgW+/aqsnuEYLkJh0HUCxIoSwdTN286xdKLDjFQYPGeqWZq+opGHlClq/3U7z8VzXxKhXHMNeAlF/8Ny+F+ib3h9Ofog3r8TYuFiAQi1AUHBwGeBkvdoGIaDFkTC2Rc4lyubORwCCSC72mUCivcj5kNQaIOBRECGg+TEJ7RWYYmIcF3WVEBzhlms0RiOEaFAAIsIjTrpXLaDOsWEWENB5h+USyp95npZNHyPoDgShUkLxvfe7VqufDvrb3DftI+6efguYKxyd5gZhYWHl0HZGyBQTc9wtWwioN3P/vTOdPpaNTZTMmUf9c8vbnG8Tozst/3yPopETsVdUdhbUJUJAEuXllRQXFzvVXVpSQlVVVYd7LS1XFrAnT+Zy7txZtn+5DYA+A4aApQZPbwKDwXAcHPsRmEymowCq3YaicfEebW4k0tBxxWa7WI7ly68xz7oHAIXOk6mgO7Z9uykwdiP0j+sImzENv4Q2njYclABKSnKpq63lYlkZ/v7+ZGcfJTExCdVu5+iRI/RMvgGdTkdAQCD5eXlIqRIbG4cpJoaLF8uIiY0jKqobUkoMUUY4WucxAAmJiUcdNjvw/ZLFi7lQ6yYZkhL/QD2okuasI1S//ReKTdFUtTkvnDh/JQgmBAq1Dy2gODGBqjVv0HToe2STH+CPRqNw7uwZ6ust1NXVYWtt5dzZM6SkpdKnb1+OZWcTFBRMc3MTZnMN0dEmgkNCMJvNWK0tlJaUEBERgRACRQhHIdUF6qst/HLqFDQaTdblAAghDg8YNNBtxNBoaLDUgiIIGNiPyN/OJVFKEvIK8J/1ACpFLkVVivCbPIP4k6dJkhLDowsJHDIIs6KjpslOYEAAQ4cPx25XaW5uwmazYTRGk33kKKGhoST16EFhQQGtra34+ekICw+jsaGBoKAgjEYjfdPT2Zq5BQCbzQZ+Ope2VAO33DYJ4CC0/QQAYmJii4E452IS9CEUnus8V+qSEojd8Cfqbp9GxfSpaK4aCSpFRLz3ARGzf9VJtsZiRUpJzxuSAUhJSXXaev8BAzDX1BAe4Xpm/92ChQAUFeZBcB/cvQpTUlMQQpyFdgclk5KSdrqUkEBwOBszv3FJCZ02hegduzuMBJUiIj/a6NR5gNPFFk4V17vU2R7unG+PvZnvQFik2wVRTGzsD5euLwege0LC9sF907DWO9mwkBJCDACYza4Xj8HjxxCyei2SIiRF6B9+nPA7M1zy1x0q57WD5e498gF2m419J1ogPBpnI0C2zQ29evXefule+wxl8wPzF3HRacFVtq21B3HmtPuUodtDCy5JYHx2mUve8Qt1bClo5KuiRnKKat3q9BZ5eW3HYQJDnY6AInMjzz37DMAXl+5dDoAQoi4lNaXMpXZVhYwMdu/4yr0VflpC3nyHoMeXooSFOqXYpKTPB6chWAvBWvp+cIbWrta12uHggX0w7lHHCREXGDV6NEKIfZe+d8hR09P7fdhZpA3SDr0G8cTS5aiq+736oJHD0U++1ekzFfjFn3KgVdKWM4NNMumdHOw/MgazZ82BfiMdneUCvXr1/rr99w4BCA4J+dvTTz1JobONSykhzAj04Zs9u90aoouNRZfQOS8oqGwkevUPbCu3grZdoqIV7Ki0ErA6i/yKrhWpc7KPOqqJ0T2cjgBztYW775xJTGzs++3vdwiAEOLILRNvdZ0NqXaY/xQPjr/ZrTFKWCi6yEgAmm0q2QW1PPnJKZJWZ1NptXd0/hK0AluLynWvZPPEx6c4WmCmqdX7UyErf/8YzHrT5fCvA2bd9xuEEB90sPVq4k1DhrwN4PTYgGqHhDROofDV9i9dGiP8/GjUh5CVZ+ajA8U8vqWAlw5WQ5AGFDcpqiIgSMPqQ9Us21bExoPFZOWZaWhxXyk+nJXFR5t3QO+hbrPAgQMHdjK6kzVSypi31q0rmb9wIYlAwaojjqNmlyUUqCmG1dNoaGhAr9e7Ne4SKiwtrMo8z5qjZsfk5wwWG08NjOCxSddhCHKdzbWHqqpoNBqY/3eIT+0YAK2O+BfSuVALy5Y+xfMrX5gohOgwi3caAUKI0rHjxh1x2aJUISoRJj/Fgge8LIsD3UJ0vHpXb766uwfUOqk/1trY9euevDCzl9fOA6xY/jQMng0Jfd32fsbMOxqvdh5c/MtMalra738z+9dUOXsIYLcRnDqU9/7xMe+85ab05QQTbjSy576eUNcuCLU2DsxNZmxKlE+6/vXZpzy3chVBg8d3PlnWhvpaGDdiGP3693/O2XOnARBCfDH3wXnmescX562rdhKB386fzycff+ST4aN7R7F6tBFaVGhRWTfBxNCekT7p2LVzB7dnzCQREK56XgjMwDN/eAEhxEvOKC6rh0OGDntkxi03QWOd2+pKQmQId971X7y3fr1PDiy69TpHLmCXzJuQ5JPs55s2Mf7mCSREBLthCbA2kRYOY8aOfcUVy2UAhBAbnlyxxkLmhx63nBIiQ5hz//08+vBDjuWoF9BpBC8Pi2LdKCMaH3Z3X1y5kmkzZpAQGeK+7KXRwp7NvPWvHQghHndFc1s/HjJsxOy5yUVe1dgSIkNY+8fX8fPzI+v77z244cCoXhEMv8G7Vd7J3FwSwgJYumwZCZ4ORggBjXVMtm5k9Njxy91R3QZACPHZ4mWrzvDiMtB4npkTIkOI1sGgwYO5J2MKJ3NPuOXHRQZiinS/7ZV3/jyL5s0hJTWVxjqrZ+fBYeuataxa92GzEOJ5d1SPZ8+Se6dMefO1DDid5dgb9IAAOxhmLOWf4dNJSU1jULxg878/o6y0tBPXGBGIMazz0a/Kigq+3LqFSSPT6HH99bxh6Yvh7hdx94u/4pEGCnNZ+WgyN/bt53ot3gaPO4lCiDNNjY1/Xq7XP1D1/CFwc9ITADsIoUDv4bDqMFkXTjL9D5mQ5bDlsUW/o0/6QAxRUYSFhoIQWCx1VFdVk3vsKC++stahJ+VuGPMkTE0DjQ6Rvd1No5etdSyE3ryLhbXmPUKIzB8dAIBAvf7B7w7u/9VNE1fpWbbCsUXuFvLKafG4ZLgjBWYugLoKXj26A17/jXOxCQ/Dkq0QbgShcSRdqh2w4dUBCK0O3l3Lt3t3ExIaNtEb37w+fjl4yLARbzw7BI4dcMyw3kJVHam0aoMwIyHdk0nEMV+0/yQCkQnJEBHTTsaHQ6yKFs4e5oW7TYwYNSZDCOHVWTqvPRFCHJFSfXHr6NSnMru/5dV80AlSRbhZqwupui1muISiQGMtA7+cxeKz1o1CiM+8FfXpHyaFUJZeKCqcHN89Ib3lkU99N/QnQquUsGIUn+Xnlet0/nf4Ivs/PYyc47Hti5oAAAAASUVORK5CYII="
+            alt="Huachipato"
+            class="team-logo"
+          />
+          <span class="team-name fw-semibold fs-5">Huachipato</span>
+        </div>
+        <div class="d-flex align-items-center gap-3">
+          <i class="bi bi-clock-fill text-primary fs-5"></i>
+          <span class="match-time fs-5">20:30 hrs</span>
+          <button class="btn btn-outline-primary btn-sm">Ver detalles</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center p-3">
+    <p>&copy; 2025 Chilean Premier League</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
