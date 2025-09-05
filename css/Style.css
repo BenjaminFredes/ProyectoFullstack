@@ -1,0 +1,74 @@
+:root {
+  --primary-blue: #0d6efd;
+  --shadow-light: rgba(0,0,0,0.15);
+  --shadow-hover: rgba(0,0,0,0.3);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+.custom-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px var(--shadow-light);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+.custom-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px var(--shadow-hover);
+}
+
+.team-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.chilean-logo {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.match-card {
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.match-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px var(--primary-blue);
+}
+
+.match-time {
+  font-weight: 600;
+  color: var(--primary-blue);
+}
+
+.vs-text {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #6c757d;
+}
+
+@media (max-width: 576px) {
+  .team-name {
+    font-size: 1rem;
+  }
+  .vs-text {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selección Chilena | Chilean Premier League</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <style>
+    body {
+      background: #f0f4f8;
+      color: #212529;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+      background: url("imagenes/Captura.PNG") no-repeat center center/cover;
+      height: 280px;
+      position: relative;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 0 0 10px rgba(0,0,0,0.7);
+      margin-bottom: 2rem;
+    }
+    header h1 {
+      font-weight: 700;
+      font-size: 2.8rem;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 0.5rem 1.5rem;
+      border-radius: 12px;
+    }
+    .section-title {
+      color: #0d6efd;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid #0d6efd;
+      padding-bottom: 0.3rem;
+    }
+    .table thead {
+      background-color: #0d6efd;
+      color: white;
+    }
+    .table-striped tbody tr:nth-of-type(odd) {
+      background-color: #e9f5ff;
+    }
+    .player-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(13, 110, 253, 0.15);
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.3s ease;
+      cursor: default;
+    }
+    .player-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(13, 110, 253, 0.3);
+    }
+    .player-photo {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 0.75rem;
+      border: 3px solid #0d6efd;
+    }
+    .match-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 1rem 1.5rem;
+      margin-bottom: 1rem;
+      transition: box-shadow 0.3s ease;
+    }
+    .match-card:hover {
+      box-shadow: 0 8px 20px rgba(13, 110, 253, 0.3);
+    }
+    .match-date {
+      font-weight: 600;
+      color: #0d6efd;
+    }
+    .match-stadium {
+      font-size: 0.9rem;
+      color: #6c757d;
+    }
+    footer {
+      background-color: #212529;
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+      margin-top: 3rem;
+    }
+    @media (max-width: 576px) {
+      header h1 {
+        font-size: 1.8rem;
+        padding: 0.3rem 1rem;
+      }
+      .player-photo {
+        width: 80px;
+        height: 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark" role="navigation">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="Pagina.html">Chilean Premier League</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="tabla.html">Tabla</a></li>
+          <li class="nav-item"><a class="nav-link" href="ranking.html">Ranking</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="seleccion.html">Selección</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="Perfil.html">Perfil</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Selección Chilena de Fútbol</h1>
+  </header>
+
+  <main class="container mb-5">
+
+    <section class="mb-5">
+      <h2 class="section-title">Tabla de Eliminatorias Mundial 2026</h2>
+      <div class="table-responsive shadow-sm rounded">
+        <table class="table table-striped table-hover align-middle text-center mb-0">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Equipo</th>
+              <th>PJ</th>
+              <th>PG</th>
+              <th>PE</th>
+              <th>PP</th>
+              <th>GF</th>
+              <th>GC</th>
+              <th>DG</th>
+              <th>Puntos</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Argentina</td><td>17</td><td>12</td><td>2</td><td>3</td><td>31</td><td>9</td><td>22</td><td>38</td></tr>
+            <tr><td>2</td><td>Brasil</td><td>17</td><td>8</td><td>4</td><td>5</td><td>24</td><td>16</td><td>8</td><td>28</td></tr>
+            <tr><td>3</td><td>Uruguay</td><td>17</td><td>7</td><td>6</td><td>4</td><td>22</td><td>12</td><td>10</td><td>27</td></tr>
+            <tr><td>4</td><td>Ecuador</td><td>17</td><td>7</td><td>8</td><td>2</td><td>13</td><td>5</td><td>8</td><td>26</td></tr>
+            <tr><td>5</td><td>Colombia</td><td>17</td><td>7</td><td>6</td><td>4</td><td>22</td><td>15</td><td>7</td><td>25</td></tr>
+            <tr><td>6</td><td>Paraguay</td><td>17</td><td>6</td><td>7</td><td>4</td><td>13</td><td>10</td><td>3</td><td>25</td></tr>
+            <tr><td>7</td><td>Venezuela</td><td>17</td><td>4</td><td>6</td><td>7</td><td>15</td><td>22</td><td>-7</td><td>18</td></tr>
+            <tr><td>8</td><td>Bolivia</td><td>17</td><td>5</td><td>2</td><td>10</td><td>16</td><td>35</td><td>-19</td><td>17</td></tr>
+            <tr><td>9</td><td>Perú</td><td>17</td><td>2</td><td>6</td><td>9</td><td>6</td><td>20</td><td>-14</td><td>12</td></tr>
+            <tr class="table-danger fw-bold"><td>10</td><td>Chile</td><td>17</td><td>2</td><td>4</td><td>11</td><td>9</td><td>27</td><td>-18</td><td>10</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h2 class="section-title">Nómina Convocada por el DT</h2>
+      <div class="row g-4">
+        
+        <div class="col-6 col-md-4 col-lg-3">
+          <a href="https://www.transfermarkt.com/lawrence-vigouroux/profil/spieler/184692" target="_blank" class="text-decoration-none text-dark"></a>
+          <div class="player-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="Brayan Cortes" class="player-photo" />
+            <h5 class="mb-1">Brayan Cortes</h5>
+            <small class="text-muted">Portero - Club</small>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="player-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="Lawrence Vigouroux" class="player-photo" />
+            <h5 class="mb-1">Lawrence Vigouroux</h5>
+            <small class="text-muted">Portero - Club</small>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="player-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/147/147142.png" alt="Eduardo Vargas" class="player-photo" />
+            <h5 class="mb-1">Eduardo Vargas</h5>
+            <small class="text-muted">Delantero - Club</small>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section>
+      <h2 class="section-title">Próximos Partidos Eliminatoria Mundial 2026</h2>
+      <div class="match-card d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-3 mb-3 mb-md-0">
+          <img src="imagenes/brasil.png" alt="Brasil" width="50" />
+          <span class="fw-semibold fs-5">Brasil</span>
+          <span class="mx-2 fs-5 fw-bold text-secondary">vs</span>
+          <img src="imagenes/chilito.png" alt="Chile" width="50" />
+          <span class="fw-semibold fs-5">Chile</span>
+        </div>
+        <div class="text-md-end">
+          <div class="match-date"><i class="bi bi-calendar-event-fill"></i> 04/09/2025</div>
+          <div class="match-stadium"><i class="bi bi-geo-alt-fill"></i> Maracana</div>
+          <div class="match-time"><i class="bi bi-clock-fill"></i> 20:30 hrs</div>
+        </div>
+      </div>
+
+      <div class="match-card d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-3 mb-3 mb-md-0">
+          <img src="imagenes/chilito.png" alt="Chile" width="50" />
+          <span class="fw-semibold fs-5">Chile</span>
+          <span class="mx-2 fs-5 fw-bold text-secondary">vs</span>
+          <img src="imagenes/uruguay.png" alt="Uruguay" width="50" />
+          <span class="fw-semibold fs-5">Uruguay</span>
+        </div>
+        <div class="text-md-end">
+          <div class="match-date"><i class="bi bi-calendar-event-fill"></i> 09/09/2025</div>
+          <div class="match-stadium"><i class="bi bi-geo-alt-fill"></i> Nacional</div>
+          <div class="match-time"><i class="bi bi-clock-fill"></i> 20:30 hrs</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="bg-dark text-white text-center p-5 mt-5">
+    <div class="social-icons mb-2">
+      <a href="https://www.instagram.com/chileanpremierleague" target="_blank" aria-label="Instagram" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.facebook.com/chileanpremierleague" target="_blank" aria-label="Facebook" class="text-white fs-4 me-3"><i class="bi bi-facebook"></i></a>
+      <a href="https://twitter.com/chileanpremier" target="_blank" aria-label="X (Twitter)" class="text-white fs-4 me-3"><i class="bi bi-x-circle"></i></a>
+      <a href="mailto:contacto@chileanpremierleague.cl" aria-label="Correo electrónico" class="text-white fs-4"><i class="bi bi-envelope-fill"></i></a>
+    </div>
+    <p>&copy; 2025 Chilean Premier League</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
